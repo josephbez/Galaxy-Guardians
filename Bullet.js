@@ -24,8 +24,6 @@ export default class Bullet {
       this.y < sprite.y + sprite.height
     ) {
       return true;
-    } else {
-      return false;
-    }
+    } 
   }
 }
